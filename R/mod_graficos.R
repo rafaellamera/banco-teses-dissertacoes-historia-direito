@@ -24,16 +24,36 @@ GRAFICOS_DIMENSOES <- c(
   "UF"                           = "uf",
   "IES"                          = "ies",
   "Programa de pós-graduação"    = "nome_programa",
-  "Idioma"                       = "idioma"
+  "Idioma"                       = "idioma",
+  "Subcategoria temática"        = "subcategoria_desc"
 )
 GRAFICOS_DIM_TEMPORAL <- c("Ano", "Década")
 
-GRAFICOS_COR_OPCOES <- c("Nenhum", "Nível (mestrado/doutorado)", "Região")
+# "Subcategoria temática" entra aqui de propósito: Ano (eixo) colorido por
+# Subcategoria é o gráfico de "como os temas mudaram ao longo do tempo" —
+# o equivalente, com taxonomia própria em vez de topic modelling, ao que
+# a seção 3.2 do artigo de referência faz com o STM.
+GRAFICOS_COR_OPCOES <- c("Nenhum", "Nível (mestrado/doutorado)", "Região", "Subcategoria temática")
+
+# Paleta qualitativa estendida (12 tons), para quando "Agrupar/colorir por"
+# = Subcategoria temática (até 12 níveis) — uma rampa de 2-4 cores do site
+# (ink/signal/muted/rule) fica visualmente indistinguível nesse volume de
+# categorias. Tons deliberadamente dessaturados/editoriais, na mesma
+# família do site, não cores puras.
+PALETA_QUALITATIVA_12 <- c(
+  "#9a2020", "#121212", "#5c5750", "#3a5a78", "#6b8f71",
+  "#b08968", "#7a5c8e", "#4f7a7a", "#a4653c", "#8a8a3c",
+  "#5c3a3a", "#3c5c8a"
+)
 
 paleta_categorica_graficos <- function(niveis) {
   n <- length(niveis)
   if (n <= 1) return(setNames(ABD_G_SIGNAL, niveis))
-  cores <- colorRampPalette(c(ABD_G_SIGNAL, ABD_G_INK, ABD_G_INK_MUTED, ABD_G_RULE))(n)
+  if (n <= 4) {
+    cores <- colorRampPalette(c(ABD_G_SIGNAL, ABD_G_INK, ABD_G_INK_MUTED, ABD_G_RULE))(n)
+  } else {
+    cores <- colorRampPalette(PALETA_QUALITATIVA_12)(n)
+  }
   setNames(cores, niveis)
 }
 

@@ -31,6 +31,14 @@ corpus <- read_csv(
   show_col_types = FALSE
 )
 
+# Subcategoria temática (HDC, HDPJ, HDESC, HDIND...), produzida por
+# scripts/classificar_subcategoria.py a partir do próprio corpus acima.
+# Arquivo separado (como rede_nos/rede_arestas abaixo) em vez de já vir
+# embutido no CSV do corpus, para não misturar a saída determinística de
+# scripts/prepare_data.R com uma classificação à parte, sujeita a revisão.
+subcategorias <- read_csv("data/corpus_subcategorias.csv", show_col_types = FALSE)
+corpus <- corpus |> left_join(subcategorias, by = "id")
+
 # --- Funcao auxiliar: busca textual insensivel a acento e caixa --------
 remover_acentos <- function(x) {
   x <- iconv(x, from = "UTF-8", to = "ASCII//TRANSLIT")
