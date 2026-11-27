@@ -91,6 +91,10 @@ rede_nos <- rede_nos |>
 # Código do site em https://<codigo>.goatcounter.com. Vazio = contador desligado.
 # Não usa cookies nem coleta dados pessoais.
 goatcounter_codigo <- "historia-direito"
+# Contador visível: soma a estimativa de acessos entre a divulgação (03/09/2026) e a
+# instalação do GoatCounter (27/11/2026), feita com rsconnect::showMetrics (5 min):
+# ver ../acessos_app_episodios.R. Daí em diante, contagem exata do GoatCounter.
+goatcounter_base <- 227L
 
 # --- Módulos -------------------------------------------------------------
 source("R/mod_busca.R")

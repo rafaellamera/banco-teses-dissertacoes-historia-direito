@@ -30,11 +30,12 @@ ui <- page_fluid(
              .then(function (d) {
                var n = parseInt(String(d.count).replace(/\\D/g, ''), 10);
                if (isNaN(n)) return;
+               n = n + %d;
                document.getElementById('abd-visitas-n').textContent = n.toLocaleString('pt-BR');
                document.getElementById('abd-visitas').hidden = false;
              })
              .catch(function () {});
-         });", goatcounter_codigo
+         });", goatcounter_codigo, goatcounter_base
       )))
     )
   ),
