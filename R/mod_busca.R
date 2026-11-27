@@ -69,6 +69,11 @@ busca_ui <- function(id) {
 
       div(
         class = "abd-filter-group",
+        if (nzchar(goatcounter_codigo)) div(
+          class = "abd-visitas", id = "abd-visitas", hidden = NA,
+          span(class = "abd-visitas-n", id = "abd-visitas-n"),
+          span(class = "abd-visitas-rotulo", "acessos desde 27/11/2026")
+        ),
         downloadButton(ns("baixar_filtrados"), "Baixar filtrados (CSV)", class = "btn-primary w-100 mb-2"),
         downloadButton(ns("baixar_completo"), "Baixar base completa (CSV)", class = "btn-outline-primary w-100")
       )

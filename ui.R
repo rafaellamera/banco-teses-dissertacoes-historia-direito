@@ -20,7 +20,22 @@ ui <- page_fluid(
                                        title: e.target.textContent.trim(), event: true});
            }
          });"
-      ))
+      )),
+      # contador público de acessos à página inicial do app (some se o GoatCounter não responder)
+      tags$script(HTML(sprintf(
+        "document.addEventListener('DOMContentLoaded', function () {
+           var p = location.pathname.indexOf('/', 1) > 0 ? location.pathname : '/banco-teses-dissertacoes-historia-direito/';
+           fetch('https://%s.goatcounter.com/counter/' + encodeURIComponent(p) + '.json')
+             .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+             .then(function (d) {
+               var n = parseInt(String(d.count).replace(/\\D/g, ''), 10);
+               if (isNaN(n)) return;
+               document.getElementById('abd-visitas-n').textContent = n.toLocaleString('pt-BR');
+               document.getElementById('abd-visitas').hidden = false;
+             })
+             .catch(function () {});
+         });", goatcounter_codigo
+      )))
     )
   ),
 

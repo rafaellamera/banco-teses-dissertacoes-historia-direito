@@ -402,3 +402,24 @@ table.dataTable td.dt-right { text-align: right; }
   padding-bottom: 0.4rem;
 }
 .abd-article a { color: var(--abd-signal); }
+
+/* Contador público de acessos (GoatCounter) */
+.abd-visitas {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--abd-ink-muted);
+}
+.abd-visitas[hidden] { display: none; }
+.abd-visitas-n {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--abd-ink);
+  font-variant-numeric: tabular-nums;
+}
+.abd-visitas-rotulo {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
