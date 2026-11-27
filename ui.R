@@ -6,7 +6,22 @@ ui <- page_fluid(
   padding = 0,
 
   tags$head(
-    tags$link(rel = "stylesheet", href = "styles.css")
+    tags$link(rel = "stylesheet", href = "styles.css"),
+    if (nzchar(goatcounter_codigo)) tagList(
+      tags$script(
+        `data-goatcounter` = sprintf("https://%s.goatcounter.com/count", goatcounter_codigo),
+        async = NA, src = "//gc.zgo.at/count.js"
+      ),
+      # registra também cada troca de aba como evento ("aba-Buscar", "aba-Gráficos"...)
+      tags$script(HTML(
+        "document.addEventListener('shown.bs.tab', function (e) {
+           if (window.goatcounter && window.goatcounter.count) {
+             window.goatcounter.count({path: 'aba-' + e.target.textContent.trim(),
+                                       title: e.target.textContent.trim(), event: true});
+           }
+         });"
+      ))
+    )
   ),
 
   div(

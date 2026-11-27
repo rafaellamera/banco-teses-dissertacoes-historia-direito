@@ -87,6 +87,11 @@ rede_nos <- rede_nos |>
     layout_y = coords_rede[match(nome_canonico, V(grafo_rede_completo)$name), 2]
   )
 
+# --- Contador de acessos (GoatCounter) ---------------------------------
+# Código do site em https://<codigo>.goatcounter.com. Vazio = contador desligado.
+# Não usa cookies nem coleta dados pessoais.
+goatcounter_codigo <- "historia-direito"
+
 # --- Módulos -------------------------------------------------------------
 source("R/mod_busca.R")
 source("R/mod_contribuicao.R")
