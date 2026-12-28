@@ -7,7 +7,7 @@ Diego Nunes,11,0,2018,2024,FALSE,TRUE
 Airton Lisle Cerqueira Leite Seelaender,10,0,2013,2024,FALSE,TRUE
 Jose Reinaldo de Lima Lopes,10,0,2005,2023,FALSE,TRUE
 Samuel Rodrigues Barbosa,10,0,2013,2024,FALSE,TRUE
-Nilo Batista,8,0,2002,2019,FALSE,TRUE
+Nilo Batista,9,0,2002,2022,FALSE,TRUE
 Walter Guandalini Junior,7,0,2018,2024,FALSE,TRUE
 Arno Dal Ri Júnior,6,0,2009,2021,FALSE,TRUE
 Gustavo Cesar Machado Cabral,6,0,2018,2024,FALSE,TRUE
@@ -40,6 +40,7 @@ Jose Eduardo Campos de Oliveira Faria,3,0,2016,2018,FALSE,TRUE
 José Luiz Borges Horta,3,0,2012,2020,FALSE,TRUE
 Karine Salgado,3,0,2018,2023,FALSE,TRUE
 Mara Regina de Oliveira,3,0,2018,2023,FALSE,TRUE
+Torquato da Silva Castro Junior,3,0,2013,2018,FALSE,TRUE
 Vera Malaguti de Souza Weglinski Batista,3,0,2003,2020,FALSE,TRUE
 Alexander Rodrigues de Castro,2,0,2021,2023,FALSE,TRUE
 Ari Marcelo Solon,2,0,2019,2020,FALSE,TRUE
@@ -54,11 +55,11 @@ Lenio Luiz Streck,2,0,2018,2023,FALSE,TRUE
 Maiquel Angelo Dezordi Wermuth,2,0,2017,2024,FALSE,TRUE
 Marcelo Casseb Continentino,2,1,2014,2022,TRUE,TRUE
 Marcelo da Costa Pinto Neves,2,0,2016,2024,FALSE,TRUE
+Marcus Fabiano Goncalves da Silva,2,0,2020,2022,FALSE,TRUE
 Maria Cristina da Silva Carmignani,2,0,2018,2023,FALSE,TRUE
 Mauricio de Albuquerque Rocha,2,0,2019,2023,FALSE,TRUE
 Paulo Emílio Vauthier Borges de Macedo,2,1,2007,2022,TRUE,TRUE
 Sayonara Grillo Coutinho Leonardo da Silva,2,0,2018,2022,FALSE,TRUE
-Torquato da Silva Castro Junior,2,0,2013,2015,FALSE,TRUE
 Valquiria Elita Renk,2,0,2020,2021,FALSE,TRUE
 Adamo Dias Alves,1,2,2010,2022,TRUE,TRUE
 Afrânio Silva Jardim,1,0,2000,2000,FALSE,TRUE
@@ -128,6 +129,8 @@ Glauco Barreira Magalhaes Filho,1,0,2018,2018,FALSE,TRUE
 Guido Fernando Silva Soares,1,0,1994,1994,FALSE,TRUE
 Gustavo Seferian Scheffer Machado,1,0,2023,2023,FALSE,TRUE
 Gustavo Senachal de Goffredo,1,0,2011,2011,FALSE,TRUE
+Homero Batista Mateus da Silva,1,0,2022,2022,FALSE,TRUE
+Horacio Wanderlei Rodrigues,1,0,2015,2015,FALSE,TRUE
 Jaime Barreiros Neto,1,0,2023,2023,FALSE,TRUE
 Jane Felipe Beltrao,1,0,2021,2021,FALSE,TRUE
 Jane Reis Goncalves Pereira,1,0,2020,2020,FALSE,TRUE
@@ -141,6 +144,7 @@ Jose Maria Gomez,1,0,2017,2017,FALSE,TRUE
 Jose Ricardo Ferreira Cunha,1,0,2021,2021,FALSE,TRUE
 Jose Rogerio Cruz e Tucci,1,0,1994,1994,FALSE,TRUE
 José Antônio Peres Gediel,1,0,2006,2006,FALSE,TRUE
+José Geraldo de Sousa Júnior,1,0,2007,2007,FALSE,TRUE
 José Rossini Campos do Couto Corrêa,1,0,2005,2005,FALSE,TRUE
 Judith Hofmeister Martins-Costa,1,0,2001,2001,FALSE,TRUE
 Juliana Neuenschwander Magalhaes,1,0,2022,2022,FALSE,TRUE
@@ -158,7 +162,6 @@ Marcelo Maciel Ramos,1,0,2016,2016,FALSE,TRUE
 Marcio Alves da Fonseca,1,0,2021,2021,FALSE,TRUE
 Marco Aurelio Marrafon,1,0,2023,2023,FALSE,TRUE
 Marcos Alcino de Azevedo Torres,1,0,2012,2012,FALSE,TRUE
-Marcus Fabiano Goncalves da Silva,1,0,2022,2022,FALSE,TRUE
 Marcus Orione Goncalves Correia,1,0,2017,2017,FALSE,TRUE
 Maria Amália de Figueiredo Pereira Alvarenga,1,0,2001,2001,FALSE,TRUE
 Maria Helena Diniz,1,0,2003,2003,FALSE,TRUE
@@ -192,6 +195,7 @@ Ruth Maria Chittó Gauer,1,0,2001,2001,FALSE,TRUE
 Sandro Alex de Souza Simões,1,1,2004,2023,TRUE,TRUE
 Sérgio Said Staut Junior,1,1,2009,2020,TRUE,TRUE
 Tercio Sampaio Ferraz Junior,1,0,1999,1999,FALSE,TRUE
+Valter Moura do Carmo,1,0,2024,2024,FALSE,TRUE
 Venceslau Tavares Costa Filho,1,1,2013,2019,TRUE,TRUE
 Vinício Carrilho Martinez,1,0,2005,2005,FALSE,TRUE
 Wellington Lourenco de Almeida,1,0,2024,2024,FALSE,TRUE
@@ -224,6 +228,7 @@ Ana Luiza Barroso Caracas de Castro,0,1,2021,2021,TRUE,FALSE
 Ana Luiza de Oliveira Alphonse,0,1,2021,2021,TRUE,FALSE
 Ana Paula Zappellini Sassi,0,1,2023,2023,TRUE,FALSE
 Ana Paula de Oliveira,0,1,2023,2023,TRUE,FALSE
+Andre Lucas Fernandes,0,1,2018,2018,TRUE,FALSE
 Andre Luiz Batista Neves,0,1,2023,2023,TRUE,FALSE
 Andre Melo Gomes Pereira,0,1,2019,2019,TRUE,FALSE
 Andre Vicente Leite de Freitas,0,1,2019,2019,TRUE,FALSE
@@ -323,11 +328,13 @@ Gabriela Back Lombardi,0,1,2023,2023,TRUE,FALSE
 Gabriela Barretto de Sa,0,2,2014,2020,TRUE,FALSE
 Gabriela Batista Pires Ramos,0,1,2018,2018,TRUE,FALSE
 Gabriela Lima Ramenzoni,0,1,2014,2014,TRUE,FALSE
-Gabriela Natacha Bechara,0,1,2019,2019,TRUE,FALSE
+Gabriela Natacha Bechara,0,2,2015,2019,TRUE,FALSE
 Gabriella Coelho Santos,0,1,2021,2021,TRUE,FALSE
 Gabriella Souza Cruz,0,1,2024,2024,TRUE,FALSE
 Gabrielle Stricker do Valle,0,1,2018,2018,TRUE,FALSE
+George Bezerra Filgueira Filho,0,1,2024,2024,TRUE,FALSE
 Gerson Lacerda Pistori,0,1,2006,2006,TRUE,FALSE
+Gianitalo Germani,0,1,2022,2022,TRUE,FALSE
 Giuliano Menezes Campos,0,1,2003,2003,TRUE,FALSE
 Glaucia Luna Meira,0,1,2003,2003,TRUE,FALSE
 Grasiela de Souza Thomsen Giorgi,0,1,2014,2014,TRUE,FALSE
@@ -456,6 +463,7 @@ Marta Regina Savi,0,1,2018,2018,TRUE,FALSE
 Mateus Rocha Tomaz,0,1,2024,2024,TRUE,FALSE
 Mateus do Prado Utzig,0,1,2022,2022,TRUE,FALSE
 Matheus Farinhas de Oliveira,0,1,2022,2022,TRUE,FALSE
+Matheus Guimaraes Silva de Souza,0,1,2020,2020,TRUE,FALSE
 Matheus Henrique Bonin Cangussu,0,1,2024,2024,TRUE,FALSE
 Matheus de Toledo Dalecio,0,1,2022,2022,TRUE,FALSE
 Mauricio Sullivan Balhe Guedes,0,1,2020,2020,TRUE,FALSE
@@ -533,12 +541,14 @@ Roberta Duboc Pedrinha,0,1,2003,2003,TRUE,FALSE
 Roberto Dalledone Machado Filho,0,1,2008,2008,TRUE,FALSE
 Roberto Kalil Ferreira,0,1,2001,2001,TRUE,FALSE
 Rodrigo Alessandro Sartoti,0,1,2017,2017,TRUE,FALSE
+Rodrigo Barcellos de Oliveira Machado,0,1,2022,2022,TRUE,FALSE
 Rodrigo Dantas Valverde,0,1,2024,2024,TRUE,FALSE
 Rodrigo Dias Silveira,0,1,2014,2014,TRUE,FALSE
 Rodrigo Duque Estrada Roig Soares,0,1,2005,2005,TRUE,FALSE
 Rodrigo Fernandes da Silva,0,1,2015,2015,TRUE,FALSE
 Romario Edson da Silva Rebelo,0,1,2024,2024,TRUE,FALSE
 Romulo Filizzola Nogueira,0,1,2022,2022,TRUE,FALSE
+Rosane Freire  Lacerda,0,1,2007,2007,TRUE,FALSE
 Rose Dayanne Santos de Brito,0,1,2016,2016,TRUE,FALSE
 Sabrina Bowen Farhat Fernandes,0,1,2015,2015,TRUE,FALSE
 Sergio Manuel Fialho Lourinho,0,1,2011,2011,TRUE,FALSE

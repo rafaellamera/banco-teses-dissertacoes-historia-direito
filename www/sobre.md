@@ -1,6 +1,6 @@
 ## Sobre o banco
 
-Este aplicativo disponibiliza, para consulta e download, um corpus de **420 teses e
+Este aplicativo disponibiliza, para consulta e download, um corpus de **427 teses e
 dissertações em História do Direito**, produzidas em Programas de Pós-Graduação em
 Direito no Brasil entre **1994 e 2024**. O aplicativo é o resultado parcial do Projeto
 de Pesquisa "Os 30 anos de História do Direito no Brasil: uma análise do banco de
@@ -20,16 +20,18 @@ Fonseca, que distinguem a História do Direito propriamente dita, ou seja, de tr
 que tomam o passado como objeto autônomo, com fonte histórica, período datado e método
 historiográfico, de escorços históricos, nos quais o passado funciona apenas como pano
 de fundo de uma discussão sobre o direito vigente. Cada trabalho pré-selecionado pelo
-filtro lexical (ver "Fonte dos dados", abaixo) é avaliado por um classificador baseado
-em indicadores léxico-sintáticos ponderados (menção a fontes primárias, arquivos,
-períodos históricos datados, historiografia, entre outros), que atribui uma pontuação
-de confiança de 0 a 10 e registra, no campo "justificativa" (visível ao marcar "Mostrar
-metadados de classificação"), a fundamentação da decisão. Os casos de confiança mais
-baixa ou ambígua foram revisados manualmente por leitura direta de título e resumo. Os
-420 registros deste banco correspondem aos trabalhos confirmados como História do
-Direito ao final desse processo; o protocolo completo de seleção e classificação está
-descrito no projeto de pesquisa descrito acima (2026-2028) e será publicado como artigo
-metodológico.
+filtro lexical (ver "Fonte dos dados", abaixo) foi avaliado, a partir do título e do
+resumo, por um modelo de linguagem (Claude Sonnet 4.6, da Anthropic), em 2 de julho de
+2026. O modelo registrou a decisão, uma nota de confiança de 0 a 10 e uma justificativa.
+A nota expressa a segurança declarada pelo próprio modelo, e não uma probabilidade de
+acerto. Dos 4.415 candidatos de programas acadêmicos, 420 foram aceitos.
+
+As 168 decisões com nota igual ou inferior a 6 passaram por validação humana. Os 59
+trabalhos aceitos nessa faixa foram confirmados. Dos 109 recusados, 102 permaneceram
+excluídos e 7 foram incluídos no corpus, identificados pela origem "Validação humana";
+neles, a nota refere-se à decisão de recusa do modelo, revertida pelo pesquisador. O
+banco reúne, assim, **427 registros**. O protocolo completo está descrito no projeto de
+pesquisa mencionado acima (2026-2028) e será publicado como artigo metodológico.
 
 ## Fonte dos dados
 
@@ -47,7 +49,8 @@ Rafael Lamera Giesta Cabral (UFERSA).
 
 - Período: 1994-2024
 - Nível: mestrado (dissertação) e doutorado (tese)
-- Total de registros: 420
+- Total de registros: 427 (282 dissertações e 145 teses)
+- Última atualização do corpus: 28/12/2026 (a versão anterior tinha 420 registros)
 - Regiões: todas as cinco regiões do Brasil, com concentração no Sudeste e Sul
 
 ## O que você pode fazer aqui

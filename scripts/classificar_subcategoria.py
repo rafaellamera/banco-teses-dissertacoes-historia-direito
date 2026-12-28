@@ -1,8 +1,9 @@
 """
 scripts/classificar_subcategoria.py
 
-Subcategorização temática do corpus HD atual (420 registros,
-data/corpus_historia_direito_1994_2024.csv). Herda o classificador
+Subcategorização temática do corpus HD atual (427 registros,
+data/corpus_historia_direito_1994_2024.csv: 420 aceitos pelo modelo e 7
+incluídos por validação humana em 28/12/2026, ids 421 a 427). Herda o classificador
 original (Estudos anteriores/subcategorizar_hd.py, calibrado sobre o
 corpus de 246 registros de junho/2026) e o estende em dois pontos,
 decididos com o usuário em 2026-08-24:
@@ -503,12 +504,17 @@ MANUAL_65_POR_ID = {
     353: "HDPJ", 357: "HDPRIV", 361: "HDIND", 370: "HDTRAB", 380: "HDPJ",
     381: "HDTRAB", 385: "HDC", 386: "HDC", 394: "HDC", 405: "HDESC", 406: "HDIC",
     412: "HDPEN", 415: "HDINST", 417: "HDTRAB", 420: "HDGEN",
+    426: "HDTRAB",  # incluído na validação humana de 28/12/2026
 }
 
 # Registros já classificados automaticamente (em outra subcategoria) que,
 # por leitura, são centralmente sobre povos indígenas e foram realocados
 # para a nova categoria HDIND (ver nota no cabeçalho).
 REALOCAR_PARA_HDIND = {230, 254, 280, 366, 397}
+
+# Caso Febrônio Índio do Brasil (medida de segurança): o dicionário indicava
+# HDC por causa do termo "Constituição"; o objeto é penal.
+REALOCAR_PARA_HDPEN = {424}
 
 ORDEM = ["HDC", "HDPJ", "HDPEN", "HDTRAB", "HDPRIV", "HDESC", "HDIC", "TMHD",
          "HDINST", "HDGEN", "HDIND", "REVISAR", "INDETERMINADO"]
@@ -534,6 +540,9 @@ def main():
             if rid in REALOCAR_PARA_HDIND:
                 subcat = "HDIND"
                 origem = "manual (realocado de outra subcategoria para HDIND)"
+            elif rid in REALOCAR_PARA_HDPEN:
+                subcat = "HDPEN"
+                origem = "manual (realocado de HDC para HDPEN)"
         contagem[subcat] += 1
         linhas.append({
             "id": rid,

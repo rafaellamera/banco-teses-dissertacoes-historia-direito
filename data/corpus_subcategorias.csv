@@ -47,6 +47,7 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 46,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
 47,HDTRAB,História Social do Direito do Trabalho,automático
 48,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
+421,HDIND,Direito e Povos Indígenas,automático
 49,HDC,História Constitucional e do Estado,automático
 50,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
 51,HDPJ,História do Pensamento e da Cultura Jurídica,automático
@@ -147,6 +148,7 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 146,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 147,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 148,HDTRAB,História Social do Direito do Trabalho,automático
+422,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
 149,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
 150,HDC,História Constitucional e do Estado,automático
 151,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
@@ -226,6 +228,7 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 225,HDC,História Constitucional e do Estado,automático
 226,HDC,História Constitucional e do Estado,automático
 227,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
+423,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 228,HDC,História Constitucional e do Estado,automático
 229,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 230,HDIND,Direito e Povos Indígenas,manual (realocado de outra subcategoria para HDIND)
@@ -279,6 +282,7 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 278,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 279,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
 280,HDIND,Direito e Povos Indígenas,manual (realocado de outra subcategoria para HDIND)
+424,HDPEN,"História do Direito Penal, Processual e Criminológico",manual (realocado de HDC para HDPEN)
 281,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
 282,HDC,História Constitucional e do Estado,automático
 283,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
@@ -344,6 +348,8 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 343,HDC,História Constitucional e do Estado,automático
 344,REVISAR,Recomenda-se revisar — possível falso HD,automático
 345,HDC,História Constitucional e do Estado,automático
+425,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
+426,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
 346,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
 347,HDC,História Constitucional e do Estado,automático
 348,HDPJ,História do Pensamento e da Cultura Jurídica,automático
@@ -419,3 +425,4 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 418,HDC,História Constitucional e do Estado,automático
 419,HDTRAB,História Social do Direito do Trabalho,automático
 420,HDGEN,Direito e Gênero / Mulheres,manual (INDETERMINADO na rodada automática)
+427,HDC,História Constitucional e do Estado,automático

@@ -9,13 +9,13 @@
 #
 # Nota metodológica (repetida da Etapa 4 do prompt original, também exibida
 # dentro do próprio painel, ver rede_ui() abaixo):
-#   - a rede reflete só os 420 trabalhos já classificados como História do
+#   - a rede reflete só os 427 trabalhos já classificados como História do
 #     Direito, não o universo completo de orientações dessas pessoas;
 #   - uma aresta "A orientou B" não implica ausência de outras orientações
 #     de A ou B fora deste corpus;
 #   - homônimos são um risco residual mesmo após a checagem manual da
 #     Etapa 0 (ver scripts/build_network.R);
-#   - não houve coorientação nos 420 registros (0 casos, ver Etapa 0).
+#   - não houve coorientação nos 427 registros (0 casos, ver Etapa 0).
 
 ABD_COR_SIGNAL <- "#9a2020"
 ABD_COR_INK    <- "#121212"
@@ -81,10 +81,10 @@ rede_ui <- function(id) {
       style = "margin-top:1.5rem; font-size:0.86rem;",
       tags$h2("Nota metodológica"),
       tags$ul(
-        tags$li("A rede reflete apenas os 420 trabalhos já classificados como História do Direito neste banco, não o universo completo de orientações dessas pessoas em outras áreas ou fora do recorte temporal (1994-2024)."),
+        tags$li("A rede reflete apenas os 427 trabalhos já classificados como História do Direito neste banco, não o universo completo de orientações dessas pessoas em outras áreas ou fora do recorte temporal (1994-2024)."),
         tags$li("Uma aresta “A orientou B” não implica ausência de outras orientações de A ou B fora deste corpus."),
         tags$li("Homônimos são um risco residual mesmo após checagem manual de grafia (nomes duplicados por caixa/acentuação e por nome parcial vs. completo foram unificados manualmente; casos de identidade incerta, como sobrenomes comuns sem outra evidência, foram mantidos separados)."),
-        tags$li("Não houve coorientação nos 420 registros do corpus: nenhum delimitador de múltiplos nomes foi encontrado no campo de orientação, então cada registro corresponde a exatamente uma aresta orientador → orientando.")
+        tags$li("Não houve coorientação nos 427 registros do corpus: nenhum delimitador de múltiplos nomes foi encontrado no campo de orientação, então cada registro corresponde a exatamente uma aresta orientador → orientando.")
       )
     )
   )

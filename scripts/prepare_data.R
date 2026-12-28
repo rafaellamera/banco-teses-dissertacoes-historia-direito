@@ -25,6 +25,10 @@ library(readr)
 
 caminho_origem <- "data-raw/Base de dados consolidada 17ago.xlsx"
 caminho_saida  <- "data/corpus_historia_direito_1994_2024.csv"
+# Sete trabalhos recusados pelo modelo e incluidos por validacao humana
+# (28/12/2026). Tem ids proprios (421-427) para que os ids 1-420, usados
+# em scripts/classificar_subcategoria.py, permanecam estaveis.
+caminho_inclusoes <- "data/inclusoes_validacao_humana.csv"
 
 if (!file.exists(caminho_origem)) {
   stop(
@@ -62,7 +66,13 @@ corpus <- corpus_bruto |>
     regiao, uf, idioma, confianca, origem, justificativa, lote
   )
 
+inclusoes <- read_csv(caminho_inclusoes, col_types = cols(.default = "c"))
+corpus <- corpus |> mutate(across(everything(), as.character))
+stopifnot(!any(inclusoes$id %in% corpus$id))
+corpus <- bind_rows(corpus, inclusoes) |>
+  arrange(ano_base) # ordenacao estavel: inclusoes ao fim de cada ano
+
 dir.create(dirname(caminho_saida), showWarnings = FALSE, recursive = TRUE)
-write_csv(corpus, caminho_saida)
+write_csv(corpus, caminho_saida, na = "")
 
 cat("OK:", nrow(corpus), "linhas gravadas em", caminho_saida, "\n")

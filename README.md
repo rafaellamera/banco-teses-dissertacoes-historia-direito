@@ -1,6 +1,6 @@
 # Banco de Teses e Dissertações em História do Direito (1994-2024)
 
-Aplicativo Shiny para busca e download de um corpus de 420 teses e dissertações em
+Aplicativo Shiny para busca e download de um corpus de 427 teses e dissertações em
 História do Direito, produzidas em Programas de Pós-Graduação em Direito no Brasil
 entre 1994 e 2024.
 
@@ -19,15 +19,17 @@ completa em CSV.
 
 Os dados sobre teses e dissertações da CAPES são públicos e estão disponíveis na Plataforma Sucupira. A seleção de teses e dissertações na área da História do Direito foi organizada a partir de algumas etapas.
 
-A primeira consistiu em selecionar, dentro do corpus principal, os produtos vinculados a programas de pós-graduação exclusivamente da área do Direito na CAPES; programas interdisciplinares não foram incluídos. No recorte temporal do projeto de pesquisa, foram selecionadas 68.108 teses e dissertações da área do Direito.
+A primeira consistiu em selecionar, dentro do corpus principal, os produtos vinculados a programas de pós-graduação exclusivamente da área do Direito na CAPES; programas interdisciplinares não foram incluídos. No recorte temporal do projeto de pesquisa, foram selecionadas 68.109 teses e dissertações da área do Direito.
 
 O marco inicial de 1994 é importante por ser o primeiro momento de indução do conteúdo de História do Direito na estrutura curricular dos cursos de Direito no Brasil. O ano de 2024 fecha os 30 anos de manutenção do conteúdo de História do Direito nos componentes curriculares dos cursos de Direito e corresponde também aos últimos dados disponíveis na Plataforma Sucupira em março de 2026, época do levantamento.
 
-Com esse corpus, aplicamos um filtro sobre títulos e resumos (os únicos dados extraídos diretamente do conteúdo das pesquisas e disponíveis na Plataforma Sucupira), com o uso de quatro descritores: história, historiografia, historiográfico e cultura jurídica. A partir desse filtro, o corpus foi reduzido para 4.246 produtos.
+Com esse corpus, aplicamos um filtro sobre títulos e resumos (os únicos dados extraídos diretamente do conteúdo das pesquisas e disponíveis na Plataforma Sucupira), com o uso de quatro descritores: história, historiografia, historiográfico e cultura jurídica. A partir desse filtro, foram reunidos 4.476 candidatos: 4.246 pelos descritores de história e historiografia e 282 por cultura jurídica, com 52 em comum. Excluídos 61 registros de programas profissionais, restaram 4.415 candidatos acadêmicos.
 
-A segunda etapa consistiu em qualificar, de forma automatizada, o que é história do direito e como o campo se organiza, a fim de identificar quais pesquisas deveriam ser selecionadas. Essa etapa foi coliderada pelo Prof. Dr. Ulisses Levy Silvério dos Reis (PPGD-UFERSA), especialista em ciência de dados aplicada ao Direito. Os índices de confiabilidade variaram de 5 a 10 e foram validados manualmente pelo pesquisador.
+A segunda etapa consistiu em qualificar, de forma automatizada, o que é história do direito e como o campo se organiza, a fim de identificar quais pesquisas deveriam ser selecionadas. Essa etapa foi coliderada pelo Prof. Dr. Ulisses Levy Silvério dos Reis (PPGD-UFERSA), especialista em ciência de dados aplicada ao Direito. A classificação foi realizada em 2 de julho de 2026 com um modelo de linguagem (Claude Sonnet 4.6, da Anthropic), que aceitou 420 trabalhos, com notas de confiança de 5 a 10.
 
-O resultado inicial compreende 420 teses e dissertações. Para mais detalhes, veja a aba "Sobre a metodologia" dentro do aplicativo.
+A terceira etapa foi a validação humana das 168 decisões com nota igual ou inferior a 6. O pesquisador confirmou os 59 trabalhos aceitos nessa faixa e, entre os 109 recusados, manteve a exclusão de 102 e incluiu 7.
+
+O corpus atual compreende 427 teses e dissertações (282 dissertações e 145 teses). A versão anterior, de agosto de 2026, tinha 420. Para mais detalhes, veja a aba "Sobre a metodologia" dentro do aplicativo.
 
 ## Reprodução local
 
@@ -65,7 +67,8 @@ shiny::runApp()
 │   ├── mod_busca.R        # módulo: filtros, tabela, detalhe em modal, downloads
 │   └── mod_contribuicao.R # módulo: banner "Sua tese não está aqui?" (link para Google Forms)
 ├── data/
-│   └── corpus_historia_direito_1994_2024.csv   # dado que o app efetivamente lê
+│   ├── corpus_historia_direito_1994_2024.csv   # dado que o app efetivamente lê
+│   └── inclusoes_validacao_humana.csv          # 7 trabalhos incluídos na validação humana
 ├── data-raw/              # planilha original (não versionada, ver .gitignore)
 ├── scripts/
 │   └── prepare_data.R     # pipeline de limpeza: xlsx -> csv
@@ -103,7 +106,9 @@ alterado.
   interface. `justificativa` e `lote` não são exibidas na UI atual.
 - Limiar de `confianca` para inclusão no corpus: nota 5 ou maior (ver aba "Sobre a
   metodologia" no app). Os 420 registros da aba "Corpus unificado v1" já respeitam
-  esse limiar; nenhum corte adicional é aplicado pelo app.
+  esse limiar; nenhum corte adicional é aplicado pelo app. Nos 7 registros com
+  `origem` "Validação humana" (`data/inclusoes_validacao_humana.csv`), a nota
+  refere-se à decisão de recusa do modelo, revertida pelo pesquisador.
 
 ## Identidade visual
 
