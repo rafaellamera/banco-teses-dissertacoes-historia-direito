@@ -516,6 +516,10 @@ REALOCAR_PARA_HDIND = {230, 254, 280, 366, 397}
 # HDC por causa do termo "Constituição"; o objeto é penal.
 REALOCAR_PARA_HDPEN = {424}
 
+# Sinalizados como REVISAR pelo dicionário, reexaminados e mantidos no
+# corpus pelo pesquisador em 28/12/2026, com tema atribuído.
+MANTIDOS_APOS_REVISAO = {263: "HDC", 335: "HDESC", 344: "HDPRIV"}
+
 ORDEM = ["HDC", "HDPJ", "HDPEN", "HDTRAB", "HDPRIV", "HDESC", "HDIC", "TMHD",
          "HDINST", "HDGEN", "HDIND", "REVISAR", "INDETERMINADO"]
 
@@ -543,6 +547,9 @@ def main():
             elif rid in REALOCAR_PARA_HDPEN:
                 subcat = "HDPEN"
                 origem = "manual (realocado de HDC para HDPEN)"
+            elif rid in MANTIDOS_APOS_REVISAO:
+                subcat = MANTIDOS_APOS_REVISAO[rid]
+                origem = "manual (sinalizado REVISAR, mantido pelo pesquisador)"
         contagem[subcat] += 1
         linhas.append({
             "id": rid,

@@ -264,7 +264,7 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 260,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
 261,HDINST,História das Instituições Jurídicas,automático
 262,HDESC,Direito e Escravidão / Raça / Pós-abolição,manual (INDETERMINADO na rodada automática)
-263,REVISAR,Recomenda-se revisar — possível falso HD,automático
+263,HDC,História Constitucional e do Estado,"manual (sinalizado REVISAR, mantido pelo pesquisador)"
 264,HDGEN,Direito e Gênero / Mulheres,automático
 265,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
 266,HDINST,História das Instituições Jurídicas,automático
@@ -337,7 +337,7 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 332,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 333,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 334,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
-335,REVISAR,Recomenda-se revisar — possível falso HD,automático
+335,HDESC,Direito e Escravidão / Raça / Pós-abolição,"manual (sinalizado REVISAR, mantido pelo pesquisador)"
 336,HDINST,História das Instituições Jurídicas,automático
 337,HDTRAB,História Social do Direito do Trabalho,automático
 338,HDGEN,Direito e Gênero / Mulheres,automático
@@ -346,7 +346,7 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 341,HDC,História Constitucional e do Estado,automático
 342,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 343,HDC,História Constitucional e do Estado,automático
-344,REVISAR,Recomenda-se revisar — possível falso HD,automático
+344,HDPRIV,História do Direito Privado,"manual (sinalizado REVISAR, mantido pelo pesquisador)"
 345,HDC,História Constitucional e do Estado,automático
 425,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 426,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
