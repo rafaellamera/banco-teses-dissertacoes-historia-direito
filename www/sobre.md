@@ -33,6 +33,11 @@ neles, a nota refere-se à decisão de recusa do modelo, revertida pelo pesquisa
 banco reúne, assim, **427 registros**. O protocolo completo está descrito no projeto de
 pesquisa mencionado acima (2026-2028) e será publicado como artigo metodológico.
 
+Cada trabalho recebeu um tema, entre onze subcategorias, atribuído inicialmente por um
+dicionário de termos. Em dezembro de 2026, uma revisão assistida por modelo de linguagem
+e aprovada pelo pesquisador corrigiu o tema de 96 trabalhos, segundo o objeto principal
+de cada pesquisa.
+
 ## Fonte dos dados
 
 Banco de Teses e Dissertações da CAPES, área de avaliação Direito (Ciências Sociais

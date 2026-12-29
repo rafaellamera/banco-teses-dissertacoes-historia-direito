@@ -520,6 +520,12 @@ REALOCAR_PARA_HDPEN = {424}
 # corpus pelo pesquisador em 28/12/2026, com tema atribuído.
 MANTIDOS_APOS_REVISAO = {263: "HDC", 335: "HDESC", 344: "HDPRIV"}
 
+# Revisão dos temas de 28/12/2026: 96 trabalhos cujo tema, atribuído pelo
+# dicionário ou caso a caso, foi corrigido segundo o objeto principal da
+# pesquisa. Decisões do pesquisador, registradas em CSV. Prevalece sobre
+# todas as regras acima.
+CAMINHO_REVISAO = "data/revisao_temas_validacao_humana.csv"
+
 ORDEM = ["HDC", "HDPJ", "HDPEN", "HDTRAB", "HDPRIV", "HDESC", "HDIC", "TMHD",
          "HDINST", "HDGEN", "HDIND", "REVISAR", "INDETERMINADO"]
 
@@ -529,6 +535,7 @@ def main():
     caminho_saida = "data/corpus_subcategorias.csv"
 
     df = pd.read_csv(caminho_corpus)
+    revisao = pd.read_csv(CAMINHO_REVISAO).set_index("id")["subcategoria"].to_dict()
     total = len(df)
 
     linhas = []
@@ -550,6 +557,9 @@ def main():
             elif rid in MANTIDOS_APOS_REVISAO:
                 subcat = MANTIDOS_APOS_REVISAO[rid]
                 origem = "manual (sinalizado REVISAR, mantido pelo pesquisador)"
+        if rid in revisao:
+            subcat = revisao[rid]
+            origem = "manual (revisão dos temas, aprovada pelo pesquisador)"
         contagem[subcat] += 1
         linhas.append({
             "id": rid,

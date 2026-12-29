@@ -29,6 +29,8 @@ A segunda etapa consistiu em qualificar, de forma automatizada, o que é histór
 
 A terceira etapa foi a validação humana das 168 decisões com nota igual ou inferior a 6. O pesquisador confirmou os 59 trabalhos aceitos nessa faixa e, entre os 109 recusados, manteve a exclusão de 102 e incluiu 7.
 
+Cada trabalho recebeu também um tema, entre onze subcategorias, atribuído inicialmente por um dicionário de termos aplicado ao título e ao início do resumo. Em 28 de dezembro de 2026, uma revisão assistida por modelo de linguagem e aprovada pelo pesquisador corrigiu o tema de 96 trabalhos, segundo o objeto principal de cada pesquisa (`data/revisao_temas_validacao_humana.csv`).
+
 O corpus atual compreende 427 teses e dissertações (282 dissertações e 145 teses). A versão anterior, de agosto de 2026, tinha 420. Para mais detalhes, veja a aba "Sobre a metodologia" dentro do aplicativo.
 
 ## Reprodução local
@@ -68,7 +70,9 @@ shiny::runApp()
 │   └── mod_contribuicao.R # módulo: banner "Sua tese não está aqui?" (link para Google Forms)
 ├── data/
 │   ├── corpus_historia_direito_1994_2024.csv   # dado que o app efetivamente lê
-│   └── inclusoes_validacao_humana.csv          # 7 trabalhos incluídos na validação humana
+│   ├── corpus_subcategorias.csv                # tema de cada trabalho
+│   ├── inclusoes_validacao_humana.csv          # 7 trabalhos incluídos na validação humana
+│   └── revisao_temas_validacao_humana.csv      # 96 temas corrigidos na revisão
 ├── data-raw/              # planilha original (não versionada, ver .gitignore)
 ├── scripts/
 │   └── prepare_data.R     # pipeline de limpeza: xlsx -> csv

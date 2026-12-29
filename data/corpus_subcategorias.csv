@@ -5,28 +5,28 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 4,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 5,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
 6,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-7,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+7,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 8,HDPEN,"História do Direito Penal, Processual e Criminológico",manual (INDETERMINADO na rodada automática)
 9,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 10,HDTRAB,História Social do Direito do Trabalho,automático
-11,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
+11,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 12,HDPJ,História do Pensamento e da Cultura Jurídica,manual (INDETERMINADO na rodada automática)
 13,HDPEN,"História do Direito Penal, Processual e Criminológico",manual (INDETERMINADO na rodada automática)
 14,HDPRIV,História do Direito Privado,automático
-15,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
-16,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
-17,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
+15,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
+16,HDESC,Direito e Escravidão / Raça / Pós-abolição,"manual (revisão dos temas, aprovada pelo pesquisador)"
+17,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 18,HDPRIV,História do Direito Privado,automático
 19,HDINST,História das Instituições Jurídicas,manual (INDETERMINADO na rodada automática)
 20,HDPRIV,História do Direito Privado,manual (INDETERMINADO na rodada automática)
 21,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 22,HDINST,História das Instituições Jurídicas,manual (INDETERMINADO na rodada automática)
 23,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
-24,HDTRAB,História Social do Direito do Trabalho,automático
+24,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 25,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
 26,HDINST,História das Instituições Jurídicas,automático
 27,HDC,História Constitucional e do Estado,manual (INDETERMINADO na rodada automática)
-28,HDTRAB,História Social do Direito do Trabalho,automático
+28,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 29,HDINST,História das Instituições Jurídicas,automático
 30,HDC,História Constitucional e do Estado,automático
 31,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
@@ -48,23 +48,23 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 47,HDTRAB,História Social do Direito do Trabalho,automático
 48,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
 421,HDIND,Direito e Povos Indígenas,automático
-49,HDC,História Constitucional e do Estado,automático
+49,HDPRIV,História do Direito Privado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 50,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
 51,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 52,HDC,História Constitucional e do Estado,automático
-53,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-54,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+53,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
+54,HDPRIV,História do Direito Privado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 55,HDC,História Constitucional e do Estado,automático
 56,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 57,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 58,HDPRIV,História do Direito Privado,automático
 59,HDINST,História das Instituições Jurídicas,automático
 60,HDC,História Constitucional e do Estado,automático
-61,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
+61,HDPRIV,História do Direito Privado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 62,HDPRIV,História do Direito Privado,automático
-63,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+63,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 64,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-65,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
+65,HDINST,História das Instituições Jurídicas,"manual (revisão dos temas, aprovada pelo pesquisador)"
 66,HDC,História Constitucional e do Estado,automático
 67,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
 68,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
@@ -73,28 +73,28 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 71,HDIC,"Direito Internacional, Comparado, Romano e Canônico",manual (INDETERMINADO na rodada automática)
 72,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 73,HDPRIV,História do Direito Privado,automático
-74,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
+74,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 75,HDINST,História das Instituições Jurídicas,automático
 76,HDPRIV,História do Direito Privado,manual (INDETERMINADO na rodada automática)
 77,HDC,História Constitucional e do Estado,automático
 78,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
-79,HDC,História Constitucional e do Estado,automático
+79,HDGEN,Direito e Gênero / Mulheres,"manual (revisão dos temas, aprovada pelo pesquisador)"
 80,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 81,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 82,HDC,História Constitucional e do Estado,automático
 83,HDPRIV,História do Direito Privado,automático
 84,HDC,História Constitucional e do Estado,automático
-85,HDC,História Constitucional e do Estado,automático
+85,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
 86,HDPRIV,História do Direito Privado,automático
 87,HDC,História Constitucional e do Estado,automático
 88,HDPRIV,História do Direito Privado,automático
-89,HDTRAB,História Social do Direito do Trabalho,automático
+89,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
 90,HDGEN,Direito e Gênero / Mulheres,automático
-91,HDPRIV,História do Direito Privado,automático
+91,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 92,HDPEN,"História do Direito Penal, Processual e Criminológico",manual (INDETERMINADO na rodada automática)
 93,HDINST,História das Instituições Jurídicas,manual (INDETERMINADO na rodada automática)
 94,HDGEN,Direito e Gênero / Mulheres,automático
-95,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+95,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 96,HDIC,"Direito Internacional, Comparado, Romano e Canônico",manual (INDETERMINADO na rodada automática)
 97,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 98,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
@@ -104,12 +104,12 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 102,HDC,História Constitucional e do Estado,manual (INDETERMINADO na rodada automática)
 103,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 104,HDPRIV,História do Direito Privado,automático
-105,HDC,História Constitucional e do Estado,automático
-106,HDINST,História das Instituições Jurídicas,automático
+105,HDTRAB,História Social do Direito do Trabalho,"manual (revisão dos temas, aprovada pelo pesquisador)"
+106,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 107,HDC,História Constitucional e do Estado,automático
 108,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 109,HDINST,História das Instituições Jurídicas,automático
-110,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+110,HDESC,Direito e Escravidão / Raça / Pós-abolição,"manual (revisão dos temas, aprovada pelo pesquisador)"
 111,HDC,História Constitucional e do Estado,automático
 112,HDC,História Constitucional e do Estado,automático
 113,HDC,História Constitucional e do Estado,automático
@@ -121,11 +121,11 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 119,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 120,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 121,HDINST,História das Instituições Jurídicas,automático
-122,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+122,HDPRIV,História do Direito Privado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 123,HDPEN,"História do Direito Penal, Processual e Criminológico",manual (INDETERMINADO na rodada automática)
 124,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 125,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
-126,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+126,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 127,HDC,História Constitucional e do Estado,automático
 128,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
 129,HDC,História Constitucional e do Estado,manual (INDETERMINADO na rodada automática)
@@ -136,41 +136,41 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 134,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 135,HDPRIV,História do Direito Privado,automático
 136,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
-137,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+137,HDGEN,Direito e Gênero / Mulheres,"manual (revisão dos temas, aprovada pelo pesquisador)"
 138,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 139,HDC,História Constitucional e do Estado,automático
 140,HDC,História Constitucional e do Estado,automático
 141,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
-142,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
-143,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-144,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+142,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
+143,HDTRAB,História Social do Direito do Trabalho,"manual (revisão dos temas, aprovada pelo pesquisador)"
+144,HDINST,História das Instituições Jurídicas,"manual (revisão dos temas, aprovada pelo pesquisador)"
 145,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-146,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+146,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 147,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-148,HDTRAB,História Social do Direito do Trabalho,automático
+148,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
 422,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
-149,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+149,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 150,HDC,História Constitucional e do Estado,automático
 151,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
-152,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+152,HDPRIV,História do Direito Privado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 153,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-154,HDPRIV,História do Direito Privado,manual (INDETERMINADO na rodada automática)
+154,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 155,HDGEN,Direito e Gênero / Mulheres,automático
 156,HDC,História Constitucional e do Estado,automático
 157,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
 158,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 159,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 160,HDC,História Constitucional e do Estado,automático
-161,HDTRAB,História Social do Direito do Trabalho,automático
-162,HDTRAB,História Social do Direito do Trabalho,automático
+161,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
+162,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
 163,HDTRAB,História Social do Direito do Trabalho,automático
-164,HDC,História Constitucional e do Estado,automático
+164,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 165,HDC,História Constitucional e do Estado,automático
-166,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-167,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-168,HDINST,História das Instituições Jurídicas,automático
+166,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
+167,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
+168,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 169,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
-170,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+170,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 171,HDPRIV,História do Direito Privado,automático
 172,HDC,História Constitucional e do Estado,automático
 173,HDPJ,História do Pensamento e da Cultura Jurídica,manual (INDETERMINADO na rodada automática)
@@ -183,11 +183,11 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 180,HDC,História Constitucional e do Estado,automático
 181,HDC,História Constitucional e do Estado,automático
 182,HDC,História Constitucional e do Estado,automático
-183,HDPRIV,História do Direito Privado,automático
+183,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
 184,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
-185,HDTRAB,História Social do Direito do Trabalho,automático
+185,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 186,HDPRIV,História do Direito Privado,automático
-187,HDC,História Constitucional e do Estado,automático
+187,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 188,HDC,História Constitucional e do Estado,automático
 189,HDC,História Constitucional e do Estado,automático
 190,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
@@ -198,13 +198,13 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 195,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 196,HDINST,História das Instituições Jurídicas,automático
 197,HDC,História Constitucional e do Estado,automático
-198,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+198,HDESC,Direito e Escravidão / Raça / Pós-abolição,"manual (revisão dos temas, aprovada pelo pesquisador)"
 199,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 200,HDC,História Constitucional e do Estado,automático
 201,HDC,História Constitucional e do Estado,automático
 202,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
-203,HDTRAB,História Social do Direito do Trabalho,automático
-204,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+203,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
+204,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 205,HDC,História Constitucional e do Estado,manual (INDETERMINADO na rodada automática)
 206,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 207,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
@@ -216,37 +216,37 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 213,HDGEN,Direito e Gênero / Mulheres,automático
 214,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 215,HDIC,"Direito Internacional, Comparado, Romano e Canônico",manual (INDETERMINADO na rodada automática)
-216,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+216,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
 217,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 218,HDINST,História das Instituições Jurídicas,automático
-219,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+219,HDESC,Direito e Escravidão / Raça / Pós-abolição,"manual (revisão dos temas, aprovada pelo pesquisador)"
 220,HDC,História Constitucional e do Estado,automático
-221,HDPRIV,História do Direito Privado,manual (INDETERMINADO na rodada automática)
-222,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-223,HDC,História Constitucional e do Estado,automático
-224,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-225,HDC,História Constitucional e do Estado,automático
+221,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
+222,HDTRAB,História Social do Direito do Trabalho,"manual (revisão dos temas, aprovada pelo pesquisador)"
+223,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
+224,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
+225,HDTRAB,História Social do Direito do Trabalho,"manual (revisão dos temas, aprovada pelo pesquisador)"
 226,HDC,História Constitucional e do Estado,automático
 227,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
 423,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 228,HDC,História Constitucional e do Estado,automático
-229,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+229,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 230,HDIND,Direito e Povos Indígenas,manual (realocado de outra subcategoria para HDIND)
-231,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+231,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 232,HDPJ,História do Pensamento e da Cultura Jurídica,manual (INDETERMINADO na rodada automática)
-233,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+233,TMHD,"Teoria, Metodologia e Historiografia Jurídica","manual (revisão dos temas, aprovada pelo pesquisador)"
 234,HDC,História Constitucional e do Estado,automático
 235,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 236,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 237,HDINST,História das Instituições Jurídicas,automático
-238,HDC,História Constitucional e do Estado,automático
+238,HDTRAB,História Social do Direito do Trabalho,"manual (revisão dos temas, aprovada pelo pesquisador)"
 239,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 240,HDC,História Constitucional e do Estado,automático
 241,HDPRIV,História do Direito Privado,automático
 242,HDPRIV,História do Direito Privado,automático
 243,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
-244,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-245,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
+244,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
+245,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 246,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 247,HDC,História Constitucional e do Estado,automático
 248,HDC,História Constitucional e do Estado,automático
@@ -256,7 +256,7 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 252,HDTRAB,História Social do Direito do Trabalho,automático
 253,HDC,História Constitucional e do Estado,automático
 254,HDIND,Direito e Povos Indígenas,manual (realocado de outra subcategoria para HDIND)
-255,HDINST,História das Instituições Jurídicas,manual (INDETERMINADO na rodada automática)
+255,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 256,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 257,HDC,História Constitucional e do Estado,automático
 258,HDC,História Constitucional e do Estado,automático
@@ -266,7 +266,7 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 262,HDESC,Direito e Escravidão / Raça / Pós-abolição,manual (INDETERMINADO na rodada automática)
 263,HDC,História Constitucional e do Estado,"manual (sinalizado REVISAR, mantido pelo pesquisador)"
 264,HDGEN,Direito e Gênero / Mulheres,automático
-265,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+265,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 266,HDINST,História das Instituições Jurídicas,automático
 267,HDPEN,"História do Direito Penal, Processual e Criminológico",manual (INDETERMINADO na rodada automática)
 268,HDC,História Constitucional e do Estado,automático
@@ -276,14 +276,14 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 272,HDC,História Constitucional e do Estado,automático
 273,HDGEN,Direito e Gênero / Mulheres,automático
 274,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
-275,HDC,História Constitucional e do Estado,automático
-276,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
+275,HDINST,História das Instituições Jurídicas,"manual (revisão dos temas, aprovada pelo pesquisador)"
+276,HDINST,História das Instituições Jurídicas,"manual (revisão dos temas, aprovada pelo pesquisador)"
 277,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 278,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
-279,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+279,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 280,HDIND,Direito e Povos Indígenas,manual (realocado de outra subcategoria para HDIND)
 424,HDPEN,"História do Direito Penal, Processual e Criminológico",manual (realocado de HDC para HDPEN)
-281,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+281,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 282,HDC,História Constitucional e do Estado,automático
 283,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 284,HDGEN,Direito e Gênero / Mulheres,automático
@@ -292,13 +292,13 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 287,HDC,História Constitucional e do Estado,automático
 288,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 289,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
-290,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+290,TMHD,"Teoria, Metodologia e Historiografia Jurídica","manual (revisão dos temas, aprovada pelo pesquisador)"
 291,HDC,História Constitucional e do Estado,automático
 292,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 293,HDTRAB,História Social do Direito do Trabalho,automático
-294,HDC,História Constitucional e do Estado,automático
+294,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
 295,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-296,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+296,HDTRAB,História Social do Direito do Trabalho,"manual (revisão dos temas, aprovada pelo pesquisador)"
 297,HDC,História Constitucional e do Estado,automático
 298,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 299,HDC,História Constitucional e do Estado,automático
@@ -307,7 +307,7 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 302,HDGEN,Direito e Gênero / Mulheres,automático
 303,HDGEN,Direito e Gênero / Mulheres,automático
 304,HDIND,Direito e Povos Indígenas,manual (INDETERMINADO na rodada automática)
-305,HDC,História Constitucional e do Estado,automático
+305,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
 306,HDC,História Constitucional e do Estado,manual (INDETERMINADO na rodada automática)
 307,HDTRAB,História Social do Direito do Trabalho,automático
 308,HDC,História Constitucional e do Estado,automático
@@ -327,34 +327,34 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 322,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 323,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 324,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
-325,HDTRAB,História Social do Direito do Trabalho,automático
+325,HDESC,Direito e Escravidão / Raça / Pós-abolição,"manual (revisão dos temas, aprovada pelo pesquisador)"
 326,HDC,História Constitucional e do Estado,automático
 327,HDC,História Constitucional e do Estado,automático
 328,HDPJ,História do Pensamento e da Cultura Jurídica,automático
 329,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
-330,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-331,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+330,HDGEN,Direito e Gênero / Mulheres,"manual (revisão dos temas, aprovada pelo pesquisador)"
+331,HDINST,História das Instituições Jurídicas,"manual (revisão dos temas, aprovada pelo pesquisador)"
 332,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-333,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+333,HDPRIV,História do Direito Privado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 334,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 335,HDESC,Direito e Escravidão / Raça / Pós-abolição,"manual (sinalizado REVISAR, mantido pelo pesquisador)"
 336,HDINST,História das Instituições Jurídicas,automático
 337,HDTRAB,História Social do Direito do Trabalho,automático
-338,HDGEN,Direito e Gênero / Mulheres,automático
+338,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 339,HDPRIV,História do Direito Privado,automático
 340,HDC,História Constitucional e do Estado,automático
-341,HDC,História Constitucional e do Estado,automático
+341,HDGEN,Direito e Gênero / Mulheres,"manual (revisão dos temas, aprovada pelo pesquisador)"
 342,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 343,HDC,História Constitucional e do Estado,automático
 344,HDPRIV,História do Direito Privado,"manual (sinalizado REVISAR, mantido pelo pesquisador)"
 345,HDC,História Constitucional e do Estado,automático
 425,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 426,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
-346,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+346,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 347,HDC,História Constitucional e do Estado,automático
 348,HDPJ,História do Pensamento e da Cultura Jurídica,automático
-349,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
-350,HDIC,"Direito Internacional, Comparado, Romano e Canônico",manual (INDETERMINADO na rodada automática)
+349,HDGEN,Direito e Gênero / Mulheres,"manual (revisão dos temas, aprovada pelo pesquisador)"
+350,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 351,HDC,História Constitucional e do Estado,automático
 352,HDC,História Constitucional e do Estado,automático
 353,HDPJ,História do Pensamento e da Cultura Jurídica,manual (INDETERMINADO na rodada automática)
@@ -367,33 +367,33 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 360,HDTRAB,História Social do Direito do Trabalho,automático
 361,HDIND,Direito e Povos Indígenas,manual (INDETERMINADO na rodada automática)
 362,HDC,História Constitucional e do Estado,automático
-363,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+363,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 364,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
-365,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+365,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 366,HDIND,Direito e Povos Indígenas,manual (realocado de outra subcategoria para HDIND)
 367,HDPRIV,História do Direito Privado,automático
-368,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+368,HDTRAB,História Social do Direito do Trabalho,"manual (revisão dos temas, aprovada pelo pesquisador)"
 369,HDC,História Constitucional e do Estado,automático
 370,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
-371,HDGEN,Direito e Gênero / Mulheres,automático
+371,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 372,HDTRAB,História Social do Direito do Trabalho,automático
-373,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
-374,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
-375,HDINST,História das Instituições Jurídicas,automático
+373,HDGEN,Direito e Gênero / Mulheres,"manual (revisão dos temas, aprovada pelo pesquisador)"
+374,HDGEN,Direito e Gênero / Mulheres,"manual (revisão dos temas, aprovada pelo pesquisador)"
+375,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 376,HDPRIV,História do Direito Privado,automático
 377,HDPRIV,História do Direito Privado,automático
 378,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
-379,HDPJ,História do Pensamento e da Cultura Jurídica,automático
+379,HDIC,"Direito Internacional, Comparado, Romano e Canônico","manual (revisão dos temas, aprovada pelo pesquisador)"
 380,HDPJ,História do Pensamento e da Cultura Jurídica,manual (INDETERMINADO na rodada automática)
 381,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
 382,HDGEN,Direito e Gênero / Mulheres,automático
 383,HDC,História Constitucional e do Estado,automático
-384,HDPRIV,História do Direito Privado,automático
+384,HDINST,História das Instituições Jurídicas,"manual (revisão dos temas, aprovada pelo pesquisador)"
 385,HDC,História Constitucional e do Estado,manual (INDETERMINADO na rodada automática)
 386,HDC,História Constitucional e do Estado,manual (INDETERMINADO na rodada automática)
-387,HDINST,História das Instituições Jurídicas,automático
+387,HDPJ,História do Pensamento e da Cultura Jurídica,"manual (revisão dos temas, aprovada pelo pesquisador)"
 388,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
-389,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+389,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 390,HDC,História Constitucional e do Estado,automático
 391,HDC,História Constitucional e do Estado,automático
 392,HDC,História Constitucional e do Estado,automático
@@ -402,20 +402,20 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 395,HDIC,"Direito Internacional, Comparado, Romano e Canônico",automático
 396,HDC,História Constitucional e do Estado,automático
 397,HDIND,Direito e Povos Indígenas,manual (realocado de outra subcategoria para HDIND)
-398,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+398,HDGEN,Direito e Gênero / Mulheres,"manual (revisão dos temas, aprovada pelo pesquisador)"
 399,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
 400,HDC,História Constitucional e do Estado,automático
 401,HDC,História Constitucional e do Estado,automático
 402,HDPEN,"História do Direito Penal, Processual e Criminológico",automático
 403,HDINST,História das Instituições Jurídicas,automático
-404,HDC,História Constitucional e do Estado,automático
+404,HDTRAB,História Social do Direito do Trabalho,"manual (revisão dos temas, aprovada pelo pesquisador)"
 405,HDESC,Direito e Escravidão / Raça / Pós-abolição,manual (INDETERMINADO na rodada automática)
 406,HDIC,"Direito Internacional, Comparado, Romano e Canônico",manual (INDETERMINADO na rodada automática)
-407,HDGEN,Direito e Gênero / Mulheres,automático
-408,TMHD,"Teoria, Metodologia e Historiografia Jurídica",automático
+407,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
+408,HDGEN,Direito e Gênero / Mulheres,"manual (revisão dos temas, aprovada pelo pesquisador)"
 409,HDGEN,Direito e Gênero / Mulheres,automático
 410,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
-411,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
+411,HDPEN,"História do Direito Penal, Processual e Criminológico","manual (revisão dos temas, aprovada pelo pesquisador)"
 412,HDPEN,"História do Direito Penal, Processual e Criminológico",manual (INDETERMINADO na rodada automática)
 413,HDPRIV,História do Direito Privado,automático
 414,HDESC,Direito e Escravidão / Raça / Pós-abolição,automático
@@ -423,6 +423,6 @@ id,subcategoria,subcategoria_desc,origem_classificacao
 416,HDC,História Constitucional e do Estado,automático
 417,HDTRAB,História Social do Direito do Trabalho,manual (INDETERMINADO na rodada automática)
 418,HDC,História Constitucional e do Estado,automático
-419,HDTRAB,História Social do Direito do Trabalho,automático
+419,HDC,História Constitucional e do Estado,"manual (revisão dos temas, aprovada pelo pesquisador)"
 420,HDGEN,Direito e Gênero / Mulheres,manual (INDETERMINADO na rodada automática)
-427,HDC,História Constitucional e do Estado,automático
+427,HDTRAB,História Social do Direito do Trabalho,"manual (revisão dos temas, aprovada pelo pesquisador)"
