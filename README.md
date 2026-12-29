@@ -72,6 +72,7 @@ shiny::runApp()
 │   ├── corpus_historia_direito_1994_2024.csv   # dado que o app efetivamente lê
 │   ├── corpus_subcategorias.csv                # tema de cada trabalho
 │   ├── inclusoes_validacao_humana.csv          # 7 trabalhos incluídos na validação humana
+│   ├── recusados_triagem.csv                   # 3.995 trabalhos recusados pelo modelo na triagem
 │   └── revisao_temas_validacao_humana.csv      # 96 temas corrigidos na revisão
 ├── data-raw/              # planilha original (não versionada, ver .gitignore)
 ├── scripts/
@@ -99,6 +100,17 @@ padronização de `nome_programa` para caixa alta, padronização de `idioma`
 ("Português"/"Inglês", ignorando acentuação e caixa) e atribuição de um identificador
 estável (`id`) por linha. Nenhum conteúdo de título, resumo, autoria ou orientação é
 alterado.
+
+## Trabalhos recusados na triagem
+
+`data/recusados_triagem.csv` reúne os 3.995 trabalhos acadêmicos que continham os
+descritores e que o modelo de linguagem não classificou como História do Direito, com
+a nota e a justificativa de cada decisão. A coluna `validacao_humana` informa a
+situação: "recusa confirmada" (102), "incluído no corpus" (7) ou "não revisado"
+(3.886, com nota 7 ou superior). A recusa indica apenas que, por título e resumo, o
+trabalho não foi reconhecido como pesquisa que toma o passado jurídico como objeto.
+Não é avaliação de qualidade e pode conter erros. Os resumos não foram incluídos e
+podem ser consultados no Catálogo de Teses e Dissertações da CAPES.
 
 ## Decisões de desenho pendentes de validação
 
