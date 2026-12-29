@@ -33,6 +33,10 @@ neles, a nota refere-se à decisão de recusa do modelo, revertida pelo pesquisa
 banco reúne, assim, **427 registros**. O protocolo completo está descrito no projeto de
 pesquisa mencionado acima (2026-2028) e será publicado como artigo metodológico.
 
+A lista dos 3.995 trabalhos recusados pelo modelo na triagem, com nota, justificativa e
+resultado da validação humana, quando houve, está disponível no
+[repositório do projeto no GitHub](https://github.com/rafaellamera/banco-teses-dissertacoes-historia-direito/blob/main/data/recusados_triagem.csv).
+
 Cada trabalho recebeu um tema, entre onze subcategorias, atribuído inicialmente por um
 dicionário de termos. Em dezembro de 2026, uma revisão assistida por modelo de linguagem
 e aprovada pelo pesquisador corrigiu o tema de 96 trabalhos, segundo o objeto principal

@@ -5,6 +5,7 @@ account: rafaellamera
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 17723450
-bundleId: 12998546
+appGuid:
+bundleId: 13000100
 url: https://rafaellamera.shinyapps.io/banco-teses-dissertacoes-historia-direito/
 version: 1
